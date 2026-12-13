@@ -16,7 +16,7 @@ one per project area:
 5. [Learning CI/CD with Zuul](/blog/chapter-5-zuul-cicd/)
 6. [Bazel and other learning experiments](/blog/chapter-6-bazel-and-learning/)
 7. [Server foundations & hardening](/blog/chapter-7-server-foundations/)
-8. [Raspberry Pi, PG wifi, and the DNS problem](/blog/chapter-8-raspberry-pi-tailscale/)
+8. [Self-hosted server (Raspberry Pi)](/blog/chapter-8-raspberry-pi-tailscale/)
 9. [Raspberry Pi as infra-as-code](/blog/chapter-9-raspberry-pi-infra-as-code/)
 
 The server runs Ubuntu 24.04, mixes Docker and Podman for containers, uses PM2
