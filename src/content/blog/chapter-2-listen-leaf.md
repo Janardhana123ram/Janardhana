@@ -1,5 +1,5 @@
 ---
-title: 'My Personal Work — Chapter 2: Listen Leaf'
+title: 'Chapter 2: Listen Leaf'
 description: 'A self-hosted web audio player built with SvelteKit — browse, upload, and play my own music library from any browser.'
 pubDate: 'Dec 13 2026'
 ---

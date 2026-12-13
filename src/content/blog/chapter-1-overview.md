@@ -1,5 +1,5 @@
 ---
-title: 'My Personal Work — Chapter 1: Overview'
+title: 'Chapter 1: Overview'
 description: 'An introduction to the self-hosted server where I build, break, and learn — webapps, self-hosted AI models, and CI/CD experiments.'
 pubDate: 'Dec 13 2026'
 ---
@@ -10,12 +10,12 @@ new infrastructure tools. This series documents that work as a set of chapters,
 one per project area:
 
 1. **Overview** (this post)
-2. [Listen Leaf — a self-hosted audio player](/blog/personal-work-chapter-2-listen-leaf/)
-3. [YourRadar API — inventory & checkout backend](/blog/personal-work-chapter-3-yourradar-api/)
-4. [Self-hosted AI with Ollama & Hugging Face](/blog/personal-work-chapter-4-self-hosted-ai/)
-5. [Learning CI/CD with Zuul](/blog/personal-work-chapter-5-zuul-cicd/)
-6. [Bazel and other learning experiments](/blog/personal-work-chapter-6-bazel-and-learning/)
-7. [Server foundations & hardening](/blog/personal-work-chapter-7-server-foundations/)
+2. [Listen Leaf — a self-hosted audio player](/blog/chapter-2-listen-leaf/)
+3. [YourRadar API — inventory & checkout backend](/blog/chapter-3-yourradar-api/)
+4. [Self-hosted AI with Ollama & Hugging Face](/blog/chapter-4-self-hosted-ai/)
+5. [Learning CI/CD with Zuul](/blog/chapter-5-zuul-cicd/)
+6. [Bazel and other learning experiments](/blog/chapter-6-bazel-and-learning/)
+7. [Server foundations & hardening](/blog/chapter-7-server-foundations/)
 
 The server runs Ubuntu 24.04, mixes Docker and Podman for containers, uses PM2
 and systemd for process management, and fronts everything with Apache as a

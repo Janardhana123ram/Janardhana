@@ -1,5 +1,5 @@
 ---
-title: 'My Personal Work — Chapter 7: Server Foundations & Hardening'
+title: 'Chapter 7: Server Foundations & Hardening'
 description: 'The groundwork before any app went live: LAMP stack, WordPress, MySQL hardening, TLS, and SSH hardening with a non-default port and mosh.'
 pubDate: 'Dec 13 2026'
 ---
