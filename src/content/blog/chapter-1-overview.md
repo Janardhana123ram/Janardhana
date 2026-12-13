@@ -16,6 +16,7 @@ one per project area:
 5. [Learning CI/CD with Zuul](/blog/chapter-5-zuul-cicd/)
 6. [Bazel and other learning experiments](/blog/chapter-6-bazel-and-learning/)
 7. [Server foundations & hardening](/blog/chapter-7-server-foundations/)
+8. [Raspberry Pi, PG wifi, and the DNS problem](/blog/chapter-8-raspberry-pi-tailscale/)
 
 The server runs Ubuntu 24.04, mixes Docker and Podman for containers, uses PM2
 and systemd for process management, and fronts everything with Apache as a
