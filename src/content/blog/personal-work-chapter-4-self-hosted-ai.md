@@ -25,3 +25,24 @@ and the training loop end to end.
 This chapter is very much a "learning in public" one: the goal isn't a
 polished product yet, it's building the muscle memory for running and
 training models without relying on someone else's infrastructure.
+
+### Key commands
+
+```bash
+# Python environment for the Hugging Face fine-tuning experiment
+cd huggingface/
+python3 -m venv .venv && source .venv/bin/activate
+pip install transformers datasets torch
+
+# train.py loads GLUE (mrpc) + Rotten Tomatoes and fine-tunes bert-base-uncased
+vim train.py
+python3 train.py
+```
+
+```bash
+# Ollama, running as a systemd service, serving qwen2.5:0.5b locally
+ollama pull qwen2.5:0.5b
+ollama list
+ollama run qwen2.5:0.5b
+systemctl status ollama
+```

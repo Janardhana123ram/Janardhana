@@ -29,3 +29,21 @@ automatically redirected to HTTPS. Source lives at
 One operational note to self: the app seeds a default admin account from
 environment variables on first boot — a reminder to always rotate that
 password before exposing anything publicly.
+
+### Key commands
+
+```bash
+git clone https://github.com/Janardhana123ram/YourRadar_api.git
+cd YourRadar_api/
+
+# Build & run as a container, exposed on 8001
+docker compose up -d --build
+docker ps
+```
+
+Apache then reverse-proxies and terminates TLS in front of it:
+
+```bash
+sudo apt install certbot python3-certbot-apache -y
+sudo certbot --apache
+```

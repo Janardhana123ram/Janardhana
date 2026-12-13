@@ -27,3 +27,39 @@ features.
 The app runs as a plain Node process (`node build`) on port 3000, and Apache
 reverse-proxies `listentoleaf.com` to it. Source lives at
 [github.com/Janardhana123ram/listen_leaf](https://github.com/Janardhana123ram/listen_leaf).
+
+### Key commands
+
+The project actually started as a quick Flask prototype before being rebuilt
+properly in SvelteKit:
+
+```bash
+# Early prototype in Flask
+git clone https://github.com/Janardhana123ram/listen_leaf.git
+cd listen_leaf/
+python3 -m venv .venv && source .venv/bin/activate
+pip install flask
+touch app.py && vim app.py
+flask run
+sudo ufw allow 5000/tcp
+sudo ufw reload
+```
+
+```bash
+# Rebuilt on Node/SvelteKit
+sudo apt install nodejs npm -y
+git checkout main && git pull
+git checkout feature/create-demo
+npm install
+npm run build
+node build
+sudo ufw allow 3000/tcp
+sudo ufw reload
+```
+
+```bash
+# Later feature branch
+git checkout feature/upload-html-files-to-specific-path
+npm run build
+node build
+```

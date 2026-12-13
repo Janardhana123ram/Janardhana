@@ -29,3 +29,44 @@ Rather than just reading about gate pipelines, speculative testing, and
 cross-project dependencies, I wanted to configure and operate a working
 instance — including debugging the inevitable container networking and
 service-ordering issues that come with a multi-service CI system.
+
+### Key commands
+
+```bash
+mkdir zuul_cicd && cd zuul_cicd/
+git clone https://opendev.org/zuul/zuul
+cd zuul/doc/source/examples/
+
+sudo apt-get install podman podman-docker podman-compose -y
+python3 -m venv .venv && source .venv/bin/activate
+pip install git-review podman-compose
+
+podman-compose -p zuul-tutorial up
+sudo ufw allow 8080/tcp
+sudo ufw allow 9000/tcp
+sudo ufw reload
+```
+
+Debugging container networking between the scheduler, MySQL, Gerrit, and
+Zookeeper was most of the real work:
+
+```bash
+docker exec -it zuul-tutorial_scheduler_1 bash
+podman ps
+podman network ls
+podman inspect zuul-tutorial_mysql_1 | grep -A5 NetworkSettings
+podman inspect examples_scheduler_1 | grep -A5 Networks
+
+podman network disconnect examples_zuul examples_mysql_1
+podman network connect --alias mysql examples_zuul examples_mysql_1
+podman network connect --alias gerrit examples_zuul examples_gerrit_1
+podman restart examples_scheduler_1 examples_web_1 examples_executor_1
+podman logs -f examples_scheduler_1
+
+podman rm -f examples_scheduler_1
+podman run -d --name examples_scheduler_1 --network examples_zuul \
+  --network-alias mysql --network-alias gerrit \
+  -v ~/zuul_cicd/zuul/doc/source/examples/etc_zuul/zuul.conf:/etc/zuul/zuul.conf:Z \
+  -v ~/zuul_cicd/zuul/doc/source/examples/etc_zuul/certs:/var/certs/certs:Z \
+  quay.io/zuul-ci/zuul-scheduler:latest
+```
