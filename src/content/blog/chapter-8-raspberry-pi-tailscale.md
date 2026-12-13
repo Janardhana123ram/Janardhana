@@ -1,5 +1,5 @@
 ---
-title: 'Chapter 8: Raspberry Pi, PG Wifi, and the DNS Problem'
+title: 'Chapter 8: Self-Hosted Server (Raspberry Pi)'
 description: 'Trying to self-host a Raspberry Pi behind paying-guest wifi, hitting a dead end with public DNS/CGNAT, and fixing it with Tailscale.'
 pubDate: 'Dec 13 2026'
 ---
