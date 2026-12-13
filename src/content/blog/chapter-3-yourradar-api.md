@@ -1,5 +1,5 @@
 ---
-title: 'My Personal Work — Chapter 3: YourRadar API'
+title: 'Chapter 3: YourRadar API'
 description: 'A containerized FastAPI service with JWT auth, role-based access, inventory CRUD, and a checkout/cart API.'
 pubDate: 'Dec 13 2026'
 ---

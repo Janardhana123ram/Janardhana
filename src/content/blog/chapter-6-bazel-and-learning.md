@@ -1,5 +1,5 @@
 ---
-title: 'My Personal Work — Chapter 6: Bazel and Other Learning Experiments'
+title: 'Chapter 6: Bazel and Other Learning Experiments'
 description: 'Working through Bazel build-system tutorials, Kubernetes, and other infrastructure topics as ongoing learning projects.'
 pubDate: 'Dec 13 2026'
 ---

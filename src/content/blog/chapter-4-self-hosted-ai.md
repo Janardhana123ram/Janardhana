@@ -1,5 +1,5 @@
 ---
-title: 'My Personal Work — Chapter 4: Self-Hosted AI'
+title: 'Chapter 4: Self-Hosted AI'
 description: 'Running small language models locally with Ollama and experimenting with model fine-tuning using Hugging Face Transformers.'
 pubDate: 'Dec 13 2026'
 ---

@@ -1,5 +1,5 @@
 ---
-title: 'My Personal Work — Chapter 5: Learning CI/CD with Zuul'
+title: 'Chapter 5: Learning CI/CD with Zuul'
 description: 'Standing up a full Zuul CI/CD tutorial stack — Gerrit, Zookeeper, Nodepool, and the Zuul executor/scheduler/web services — to learn how OpenStack-style CI pipelines work.'
 pubDate: 'Dec 13 2026'
 ---
