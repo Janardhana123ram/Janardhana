@@ -18,6 +18,7 @@ one per project area:
 7. [Server foundations & hardening](/blog/chapter-7-server-foundations/)
 8. [Self-hosted server (Raspberry Pi)](/blog/chapter-8-raspberry-pi-tailscale/)
 9. [Raspberry Pi as infra-as-code](/blog/chapter-9-raspberry-pi-infra-as-code/)
+10. [From Tailscale to Cloudflare Tunnel](/blog/chapter-10-cloudflare-tunnel/)
 
 The server runs Ubuntu 24.04, mixes Docker and Podman for containers, uses PM2
 and systemd for process management, and fronts everything with Apache as a
